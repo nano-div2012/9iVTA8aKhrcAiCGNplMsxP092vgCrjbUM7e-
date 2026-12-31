@@ -1,6 +1,10 @@
 {
-  "appName": "Web App",
-  "packageName": "com.example.webapp",
+  "appName": "Presensi Smansasit",
+  "packageName": "com.web2apk.presensismansasit5a2p",
   "orientation": "auto",
-  "permissions": ["internet", "network_state"]
+  "permissions": [
+    "notification",
+    "location",
+    "vibrate"
+  ]
 }
